@@ -2,14 +2,6 @@
 
 Tienda de comida peruana con Angular 18, Spring Boot, Oracle y Mercado Pago Checkout Pro. Incluye carta, carrito, cuentas de clientes, historial de pedidos y gestión del catálogo por administradores.
 
-## Documentación final de El Batán S.A.C.
-
-[Consultar el informe final de Análisis y Diseño de Sistemas (PDF)](docs/ElBatan-ProyectoFinal.pdf)
-
-El informe reúne el trabajo de las unidades 1 y 2 sobre el Sistema Integral de Gestión de El Batán S.A.C. Presenta el caso de la empresa, los requisitos de pedidos, delivery, pagos, inventario y compras, los diagramas de arquitectura C1 a C3, los modelos de dominio y de datos, y la auditoría de consistencia del diseño.
-
-Para esta fase, el informe adopta una arquitectura en capas de presentación, lógica de negocio y acceso a datos, con la separación `Controller` → `Service` → `Repository`. La operación sin conexión, las alertas predictivas de inventario, la auditoría de cambios de medio de pago y el monitor de cocina figuran como capacidades objetivo. Las instrucciones de ejecución que siguen corresponden a Cocina UPeU.
-
 ## Ejecutar en local
 
 Necesitas Java 21 y Node.js 22 LTS. Abre dos terminales desde la raíz.
