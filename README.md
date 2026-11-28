@@ -2,6 +2,12 @@
 
 Tienda de comida peruana con Angular 18, Spring Boot, Oracle y Mercado Pago Checkout Pro. Incluye carta, carrito, cuentas de clientes, historial de pedidos y gestión del catálogo por administradores.
 
+## HECHO POR
+
+**James Rios** · [@James20i789](https://github.com/James20i789)
+
+Programador en desarrollo.
+
 ## Ejecutar en local
 
 Necesitas Java 21 y Node.js 22 LTS. Abre dos terminales desde la raíz.
