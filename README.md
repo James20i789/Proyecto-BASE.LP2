@@ -2,12 +2,6 @@
 
 Tienda de comida peruana con Angular 18, Spring Boot, Oracle y Mercado Pago Checkout Pro. Incluye carta, carrito, cuentas de clientes, historial de pedidos y gestión del catálogo por administradores.
 
-## HECHO POR
-
-**James Rios** · [@James20i789](https://github.com/James20i789)
-
-Programador en desarrollo.
-
 ## Ejecutar en local
 
 Necesitas Java 21 y Node.js 22 LTS. Abre dos terminales desde la raíz.
@@ -57,3 +51,14 @@ El backend fija el importe en soles a partir del catálogo y reserva el stock po
 ```
 
 Las pruebas del backend usan H2 y respuestas simuladas del proveedor. Cubren registro, sesión, cierre de sesión, límites de intentos, aislamiento de pedidos, firma del webhook, confirmación de importes, duplicados y vencimientos.
+
+## Hecho por
+
+© 2026 **James Rios** · [@James20i789 en GitHub](https://github.com/James20i789)  · Desarrollo del Proyecto Base del curso de LENGUAJE DE PROGRAMACIÓN II
+
+
+<a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="64" height="64" alt="Avatar de James Rios"></a>
+
+- **Usuario y perfil de GitHub** · [@James20i789](https://github.com/James20i789)
+- **Biografía pública** · Programador en desarrollo
+- **Redes enlazadas en el perfil** · [Instagram](https://www.instagram.com/jamechouu.rs__/) y [Facebook](https://web.facebook.com/james.alfredo.3979489/)
