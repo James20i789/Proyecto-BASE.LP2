@@ -52,13 +52,20 @@ El backend fija el importe en soles a partir del catálogo y reserva el stock po
 
 Las pruebas del backend usan H2 y respuestas simuladas del proveedor. Cubren registro, sesión, cierre de sesión, límites de intentos, aislamiento de pedidos, firma del webhook, confirmación de importes, duplicados y vencimientos.
 
-## Hecho por
+## AUTOR | RESPONSABLE
 
-© 2026 **James Rios** · [@James20i789 en GitHub](https://github.com/James20i789)  · Desarrollo del Proyecto Base del curso de LENGUAJE DE PROGRAMACIÓN II
+<table>
+  <tr>
+    <td align="center" valign="middle" width="120">
+      <a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="92" height="92" alt="Avatar de James Rios"></a>
+    </td>
+    <td valign="middle">
+      <strong><code>@author JamesRios</code></strong><br>
+      Programador en desarrollo y autor de este proyecto <strong> BASE-LP2 | PERIODO 2026.II k</strong>.
+      <br><br>
+      <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
+    </td>
+  </tr>
+</table>
 
-
-<a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="64" height="64" alt="Avatar de James Rios"></a>
-
-- **Usuario y perfil de GitHub** · [@James20i789](https://github.com/James20i789)
-- **Biografía pública** · Programador en desarrollo
-- **Redes enlazadas en el perfil** · [Instagram](https://www.instagram.com/jamechouu.rs__/) y [Facebook](https://web.facebook.com/james.alfredo.3979489/)
+<sub>© 2026 James Rios</sub>
