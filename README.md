@@ -61,7 +61,7 @@ Las pruebas del backend usan H2 y respuestas simuladas del proveedor. Cubren reg
     </td>
     <td valign="middle">
       <strong><code>@author JamesRios</code></strong><br>
-       Programador en desarrollo | Autor de este proyecto | <strong> PROYECTO - BASE.LP2 </strong>.
+       Programador en desarrollo | Autor de este proyecto | <strong> BASE.LP2 </strong>.
       <br><br>
       <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
     </td>
